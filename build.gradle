@@ -9,8 +9,9 @@ base {
     archivesName = mod_id
 }
 
-def forgeSrg = 'C:/Users/rgrdeew/.gradle/caches/forge_gradle/minecraft_user_repo/net/minecraftforge/forge/1.20.1-47.4.10/forge-1.20.1-47.4.10-srg.jar'
-def mcLibs = 'D:/Users/rgrdeew/Desktop/工作目录/服务端/libraries'
+def forgeSrg = "${System.getProperty('user.home')}/.gradle/caches/forge_gradle/minecraft_user_repo/net/minecraftforge/forge/1.20.1-47.4.10/forge-1.20.1-47.4.10-srg.jar"
+
+def mcLibs = file('libs')
 
 repositories {
     mavenCentral()
