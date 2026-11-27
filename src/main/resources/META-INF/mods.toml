@@ -1,0 +1,38 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="epicfightxparagliderstaminacompat"
+version="${mod_version}"
+displayName="Epic Fight x Paraglider Stamina Compat"
+authors="Compat Port"
+description='Redirects Epic Fight battle-mode stamina to Paraglider stamina, adds sprint/swim drain, a configurable regeneration speed, exhausted idle/walk animations, and a real 5.67s exhaustion stagger animation. When the bar hits zero the player gets the single "Tired" effect (Weakness + Slowness combined) and cannot act again until stamina is completely refilled - walking and jumping stay allowed.'
+
+[[dependencies.epicfightxparagliderstaminacompat]]
+    modId="forge"
+    mandatory=true
+    versionRange="[47,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.epicfightxparagliderstaminacompat]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.20.1,1.21)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.epicfightxparagliderstaminacompat]]
+    modId="epicfight"
+    mandatory=true
+    versionRange="[20.14.8,)"
+    ordering="AFTER"
+    side="BOTH"
+
+[[dependencies.epicfightxparagliderstaminacompat]]
+    modId="paraglider"
+    mandatory=true
+    versionRange="[20.1.3,)"
+    ordering="AFTER"
+    side="BOTH"

@@ -1,0 +1,26 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.epicfightxparaglider.compat.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "mixins": [
+    "ItemCapabilityReloadListenerMixin",
+    "ParagliderLocalConfigMixin",
+    "PlayerPatchStaminaMixin",
+    "PlayerPatchTickMixin",
+    "SkillGateMixin",
+    "StaminaRegenMixin",
+    "ServerAnimatorStaggerMixin"
+  ],
+  "client": [
+    "BattleModeGuiMixin",
+    "ClientPlayerMovementMixin",
+    "ExhaustedMotionMixin",
+    "PlayerPatchInitAnimatorMixin",
+    "StaminaWheelConsumeMixin",
+    "LayerStaggerMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
